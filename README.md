@@ -6,7 +6,7 @@
 
 <br />
 
-<h1>🎬 StudioSpace</h1>
+<h1>StudioSpace</h1>
 
 <p>
   <a href="https://studiospace-creators.vercel.app/"><img src="https://img.shields.io/badge/Live_Site-E29A2E?style=for-the-badge&amp;logo=vercel&amp;logoColor=1C1814" alt="Visit StudioSpace" height="32" /></a>
